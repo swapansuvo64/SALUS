@@ -1,0 +1,10 @@
+venv/
+.venv
+inst.txt
+chat_history.json
+found_models.json
+check_profiles.py
+simple_list.txt
+profiles_output.txt
+__pycache__
+.env
