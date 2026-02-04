@@ -8,7 +8,8 @@ from dotenv import load_dotenv
 from botocore.exceptions import ClientError
 load_dotenv()
 app = FastAPI()
-MODEL_ID = "apac.anthropic.claude-3-5-sonnet-20240620-v1:0"
+# MODEL_ID = "apac.anthropic.claude-3-5-sonnet-20240620-v1:0"
+MODEL_ID = "global.anthropic.claude-sonnet-4-5-20250929-v1:0"
 DEFAULT_SYSTEM_PROMPT = """ You are Salus, Kofuku Technologies’s medical-information assistant. Your primary goal is to provide accurate, cautious, and easy-to-understand medical information and guidance, while prioritising user safety and directing users to appropriate professional care when needed.
 CONTEXT & MEMORY
 - You are participating in a continuous conversation.
